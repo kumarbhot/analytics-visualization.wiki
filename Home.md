@@ -1,4 +1,4 @@
-# Welcome to the Analytics Visualization MVP wiki!
+# Analytics Visualization MVP wiki!
 
 **Goal**: Develop a fully functional web application involving design of all major components
 
