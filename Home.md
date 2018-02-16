@@ -19,7 +19,7 @@ A UI view for visualizing the data.
 
 ## Documents
 
-* Challenges Archive
+* [Challenges Archive](https://github.com/KumarBhot/analytics-visualization/wiki/Challenges-Archive)
 * Design Phase
   * [Understanding the meaning of fields from the given Visualization Data](https://github.com/KumarBhot/analytics-visualization/wiki/Understanding-the-meaning-of-data-fields)
   * User Interaction Workflows
