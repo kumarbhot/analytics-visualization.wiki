@@ -1,0 +1,1 @@
+![What do the Data Fields mean?](https://files.slack.com/files-tmb/T2BMHJV7B-F99JE3F7B-5543f838c1/visualization-data_1024.png)
