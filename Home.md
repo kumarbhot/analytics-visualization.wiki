@@ -1,6 +1,6 @@
 # Welcome to the Analytics Visualization MVP wiki!
 
-**Goal**: The first cut - fully functional web application involving design of all major components
+**Goal**: Develop a fully functional web application involving design of all major components
 
 ## Delivery Expectations
 
