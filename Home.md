@@ -21,7 +21,7 @@ A UI view for visualizing the data.
 
 * Challenges Archive
 * Design Phase
-  * Understanding the meaning of fields from the given Visualization Data
+  * [Understanding the meaning of fields from the given Visualization Data](https://github.com/KumarBhot/analytics-visualization/wiki/Understanding-the-meaning-of-data-fields)
   * User Interaction Workflows
   * Navigation
 * Development
