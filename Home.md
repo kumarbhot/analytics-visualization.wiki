@@ -3,7 +3,6 @@
 **Goal**: The first cut - fully functional web application involving design of all major components
 
 ## Delivery Expectations
----
 
 ### Back-end:
 
@@ -19,7 +18,6 @@ A UI view for visualizing the data.
 * The visualization to provide insights into the data. Example: What questions would the user most want to ask and answer with the data?
 
 ## Documents
----
 
 * Challenges Archive
 * Design Phase
