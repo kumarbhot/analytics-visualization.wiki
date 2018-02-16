@@ -1,1 +1,1 @@
-![What do the data fields mean?](https://drive.google.com/file/d/1zDBasGJicFjFvfgTR0yBxfCs3GHX2IOL/view?usp=sharing)
+![What do the data fields mean?](https://drive.google.com/file/d/1zDBasGJicFjFvfgTR0yBxfCs3GHX2IOL/view)
