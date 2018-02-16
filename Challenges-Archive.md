@@ -1,4 +1,4 @@
-1. Understanding the Data
+### Understanding the Data
 
 Looking at the raw data at first attempt didn't make any sense. After receiving the written explanation about each 'field title', only a couple of fields could be understood. Finally when it was explained in an one-on-one discussion with an example, everything became clear.
 
