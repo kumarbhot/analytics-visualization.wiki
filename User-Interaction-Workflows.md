@@ -14,4 +14,4 @@ Here is the logical order of the fields
 These data fields can then be organized into three layers (as shown in the figure above):
   * The first layer is that of `Week`, `Day`, `BotChannel`, `Subcategory` and `Category`
   * The `NumMessages`, `AvgResponseTime` and `Sentiment` makes the second layer
-  * `NumUniqUsers' is always derived at a Day level and in context of BotChannel, Subcategory and the Category
+  * `NumUniqUsers` is always derived at a Day level and in context of BotChannel, Subcategory and the Category
