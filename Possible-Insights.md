@@ -28,10 +28,11 @@ After being able to order and organize the data fields through the above mention
 1. Keep the `NumUniqUsers` aside - that's going to be only a single insight
 2. Start with the top field, one at a time and go in the downward direction to count meaningful combinations
 3. While on a field and calculating combinations, do not consider the fields above the cursor
+4. The base axis is only Layer-1 fields
 
-Taking this approach, helped deriving the following 33 possibilities for the Insights
+Taking this approach helped deriving the following 33 possibilities for the Insights
 
-**Week**
+**Week** as the base
 ```
 1. Aggregate Intent vs Aggregate Help Interactions
 2. Aggregate Messages
@@ -45,7 +46,7 @@ Taking this approach, helped deriving the following 33 possibilities for the Ins
 10. Aggregate Sentiment per Category
 11. Aggregate Sentiment and aggregate AvgResponseTime per Category
 ```
-**Day**
+**Day** as the base
 ```
 12. Aggregate Intent vs Aggregate Help Interactions
 13. Aggregate Messages
@@ -60,11 +61,11 @@ Taking this approach, helped deriving the following 33 possibilities for the Ins
 22. Aggregate Sentiment and aggregate AvgResponseTime per Category
 23. Aggregate NumUniqUsers per Category per Channel
 ```
-**BotChannel**	
+**BotChannel** as the base
 ```
 24. (All Aggregates) NumMessages, AvgResponseTime, Sentiment
 ```
-**Subcategory**
+**Subcategory** as the base
 ```
 25. Aggregate NumMessages
 26. Aggregate NumMessages per Category
@@ -73,7 +74,7 @@ Taking this approach, helped deriving the following 33 possibilities for the Ins
 29. Aggregate Sentiment
 30. Aggregate Sentiment per Category
 ```
-**Category**
+**Category** as the base
 ```
 31. Aggregate NumMessages
 32. Aggregate AvgResponseTime
