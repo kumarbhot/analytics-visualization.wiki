@@ -21,7 +21,7 @@
 
 ### How to calculate the total number of possible Insights among these data fields?
 
-A straight mathematical answer with 9 fields is 362880 (`P ( n , r ) = n ! ( n − r ) !`). But majority of those combinations would be useless and moreover meaningless.
+A straight mathematical answer with 9 fields is 362,880 [`P ( n , r ) = n ! ( n − r ) !`]. But majority of those combinations would be useless and moreover, meaningless.
 
 After being able to order and organize the data fields through the above mentioned arrangement, zeroing on the meaningful possibilities becomes easy. Here are the steps:
 
@@ -32,6 +32,7 @@ After being able to order and organize the data fields through the above mention
 Taking this approach, helped deriving the following 33 possibilities for the Insights
 
 **Week**
+```
 1. Aggregate Intent vs Aggregate Help Interactions
 2. Aggregate Messages
 3. Aggregate Messages per Channel
@@ -43,8 +44,9 @@ Taking this approach, helped deriving the following 33 possibilities for the Ins
 9. Aggregate AvgResponseTime per Category per Channel
 10. Aggregate Sentiment per Category
 11. Aggregate Sentiment and aggregate AvgResponseTime per Category
-
+```
 **Day**
+```
 12. Aggregate Intent vs Aggregate Help Interactions
 13. Aggregate Messages
 14. Aggregate Messages per Channel
@@ -57,19 +59,23 @@ Taking this approach, helped deriving the following 33 possibilities for the Ins
 21. Aggregate Sentiment per Category
 22. Aggregate Sentiment and aggregate AvgResponseTime per Category
 23. Aggregate NumUniqUsers per Category per Channel
-
+```
 **BotChannel**	
+```
 24. (All Aggregates) NumMessages, AvgResponseTime, Sentiment
-
+```
 **Subcategory**
+```
 25. Aggregate NumMessages
 26. Aggregate NumMessages per Category
 27. Aggregate AvgResponseTime
 28. Aggregate AvgResponseTime per Category
 29. Aggregate Sentiment
 30. Aggregate Sentiment per Category
-
+```
 **Category**
+```
 31. Aggregate NumMessages
 32. Aggregate AvgResponseTime
 33. Aggregate Sentiment
+```
