@@ -1,0 +1,3 @@
+Since this application is a very simple single-page requirement, there is no need for navigation menu/bar. The insights on this dashboard page, are categorized on five different bases - Week, Day, BotChannel, Subcategory and Category. The page can be divided into two columns and three rows to place each section. To allow selection of an insight type under each of these bases, a drop-down can be used, per base section.
+
+![Dashboard Wireframe](https://github.com/KumarBhot/analytics-visualization/blob/master/design-research/wireframes/dashboard.png?raw=true)
