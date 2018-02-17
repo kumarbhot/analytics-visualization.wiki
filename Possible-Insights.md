@@ -32,6 +32,8 @@ After being able to order and organize the data fields through the above mention
 
 Taking this approach helped deriving the following 33 possibilities for the Insights
 
+***
+
 **Week** as the base
 ```
 1. Aggregate Intent vs Aggregate Help Interactions
