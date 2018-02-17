@@ -23,7 +23,7 @@ A UI view for visualizing the data.
 * Design Phase
   * [Understanding the meaning of fields from the given Visualization Data](https://github.com/KumarBhot/analytics-visualization/wiki/Understanding-the-meaning-of-data-fields)
   * [Possible Insights](https://github.com/KumarBhot/analytics-visualization/wiki/Possible-Insights)
-  * Navigation
+  * [Dashboard Wireframe](https://github.com/KumarBhot/analytics-visualization/wiki/Dashboard-Wireframe)
 * Development
   * Technology Stack
   * API Design
