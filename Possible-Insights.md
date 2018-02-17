@@ -30,7 +30,7 @@ After being able to order and organize the data fields through the above mention
 3. While on a field and calculating combinations, do not consider the fields above the cursor
 4. The base axis is only Layer-1 fields
 
-Taking this approach helped deriving the following 33 possibilities for the Insights
+Taking this approach helped deriving the following **33 possibilities** for the Insights
 
 ***
 
